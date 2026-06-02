@@ -1,0 +1,30 @@
+body {
+    color: white;
+    background-color: green;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul {
+    display: flex;
+    text-shadow: chartreuse;
+    justify-content: space-around;
+    list-style-type: none;
+    align-items: center;
+    border: 15px solid greenyellow
+    padding: 20px;~
+}
+
+a {
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    align-content: center
+}
+
+.center {
+    text-align: ;
+}
